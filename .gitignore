@@ -1,0 +1,47 @@
+# Archives and internal tools - not part of the public product
+_archives/
+RegCodeGenerator/
+Dumps/
+LogConvertingTool/
+Testing/
+
+# Visual Studio build output
+Debug/
+Release/
+x32/
+x64/
+Checked/
+Free/
+ipch/
+.vs/
+
+# Compiled outputs
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.ipdb
+*.iobj
+*.obj
+*.pch
+
+# Exception: third-party static libs checked into source
+!USBTrace/lib/cfgmgr32.lib
+
+# Visual Studio local/user files
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.aps
+
+# MFC resource backups
+*.bak
+
+# Build logs and IDE build artifacts (contain internal machine paths)
+*.log
+*.wrn
+*.plg

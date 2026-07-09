@@ -1,0 +1,24 @@
+
+
+AMD64_OBJECTS=\
+ $(OBJ_PATH)\$O\asmroutines.obj \
+ $(OBJ_PATH)\$O\init.obj \
+ $(OBJ_PATH)\$O\ioctl.obj \
+ $(OBJ_PATH)\$O\util.obj \
+ $(OBJ_PATH)\$O\read.obj \
+ $(OBJ_PATH)\$O\queue.obj \
+ $(OBJ_PATH)\$O\debug.obj \
+ $(OBJ_PATH)\$O\log.obj \
+
+
+_RES_FILE=$(OBJ_PATH)\$O\utdrv.res
+
+
+
+# lowercased
+BASEDIR=d:\winddk\7600.16385.1
+OBJECT_ROOT=d:\winddk\7600.16385.1
+MAKEDIR_LOWERCASE=l:\sysnucleus\work\project1\sourcecode\utdrv
+OBJ_PATH=l:\sysnucleus\work\project1\sourcecode\utdrv
+CONCURRENT_MIDL=0
+CONCURRENT_MANIFEST_BUILD=0

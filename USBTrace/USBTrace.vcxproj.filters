@@ -1,0 +1,495 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0d8e3d9a-89cd-42f8-b347-1e4de9491e45}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Source Files\HexEditSource">
+      <UniqueIdentifier>{cf6204ab-29e8-4ee8-998b-a81fa0e9677a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\SimpleBrowser">
+      <UniqueIdentifier>{4772876d-0a7d-465e-ad46-0a6afa2e580f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\HLinkCtrl">
+      <UniqueIdentifier>{50e6f831-d7a8-4d4b-9bc0-db025a0f37bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\SMTP">
+      <UniqueIdentifier>{adbae63f-d603-4715-9ebf-e85ef32c8c5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CPPToolTip">
+      <UniqueIdentifier>{08a817a7-3098-403a-901b-4c8245a0c1a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\SysInfo">
+      <UniqueIdentifier>{afe80eed-8085-47a1-b924-80614c1f32b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ErrorReporting">
+      <UniqueIdentifier>{1e41964b-5a32-440a-865e-7cba1007a9df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Graph">
+      <UniqueIdentifier>{a65ee439-b4b4-4b75-b990-fbb680661f31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Template">
+      <UniqueIdentifier>{057dbfbc-ba11-4e1c-87c3-1ae3aaf350e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{8aac9c32-966e-4be6-a66d-8cbe4d0a0942}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Header Files\HexEditHeader">
+      <UniqueIdentifier>{aa3b6d72-2912-494b-a9d3-2af56f7ab78f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\DDK">
+      <UniqueIdentifier>{779f101f-ef06-43e5-97d7-e1c5abe4f680}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\SimpleBrowserHeader">
+      <UniqueIdentifier>{0336b92b-aecf-443d-8a70-58a2ffc385c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\HLinkCtrlHeader">
+      <UniqueIdentifier>{d27ddb05-19d4-4cbe-bfba-7ee143cf7822}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\SMTPHeader">
+      <UniqueIdentifier>{49fc8626-72b5-49f7-885b-f9fbed813b9a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\CPPToolTipHeader">
+      <UniqueIdentifier>{edb7af5c-b8bd-438c-8e1d-6b2154586ec5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\SysInfoHeader">
+      <UniqueIdentifier>{7db0af7c-ecde-40a5-9bd7-743fdae36dd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ErrorReportingHeader">
+      <UniqueIdentifier>{80544a9a-7391-4245-bd31-fc113ea87c75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GraphHeader">
+      <UniqueIdentifier>{9551a387-71e6-4a8a-ae49-a7dcfe1bdb57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\TemplateHeader">
+      <UniqueIdentifier>{cedeab53-c806-450a-a873-89e0b2ce69d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{866da973-3bee-4365-a050-ff64f1d14f1c}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AddCommentDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Buffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CapturePref.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DeviceClassManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DriverMon.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ExportDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FilterDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Info.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InfoGen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IrpUrbTextUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="log.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PerfDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Registration.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SearchDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SerialNumDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SFHelper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Splash.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TriggerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="USBTrace.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="USBTraceDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="USBTraceView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="USBView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UtDrvCtl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HexEdit.cpp">
+      <Filter>Source Files\HexEditSource</Filter>
+    </ClCompile>
+    <ClCompile Include="HexEdit\hexeditbase.cpp">
+      <Filter>Source Files\HexEditSource</Filter>
+    </ClCompile>
+    <ClCompile Include="SimpleBrowser\SimpleBrowser.cpp">
+      <Filter>Source Files\SimpleBrowser</Filter>
+    </ClCompile>
+    <ClCompile Include="HLinkCtrl\Hlinkctl.cpp">
+      <Filter>Source Files\HLinkCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="smtp\Smtp.cpp">
+      <Filter>Source Files\SMTP</Filter>
+    </ClCompile>
+    <ClCompile Include="CPPToolTip\CeXDib.cpp">
+      <Filter>Source Files\CPPToolTip</Filter>
+    </ClCompile>
+    <ClCompile Include="CPPToolTip\PPDrawManager.cpp">
+      <Filter>Source Files\CPPToolTip</Filter>
+    </ClCompile>
+    <ClCompile Include="CPPToolTip\PPHtmlDrawer.cpp">
+      <Filter>Source Files\CPPToolTip</Filter>
+    </ClCompile>
+    <ClCompile Include="CPPToolTip\PPTooltip.cpp">
+      <Filter>Source Files\CPPToolTip</Filter>
+    </ClCompile>
+    <ClCompile Include="SysInfo\cpu_info.cpp">
+      <Filter>Source Files\SysInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="SysInfo\Dtwinver.cpp">
+      <Filter>Source Files\SysInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="SysInfo\SysInfoDefs.cpp">
+      <Filter>Source Files\SysInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="ErrorReport.cpp">
+      <Filter>Source Files\ErrorReporting</Filter>
+    </ClCompile>
+    <ClCompile Include="ReportForm.cpp">
+      <Filter>Source Files\ErrorReporting</Filter>
+    </ClCompile>
+    <ClCompile Include="Graph\2DPushGraph.cpp">
+      <Filter>Source Files\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="TemplateListDlg.cpp">
+      <Filter>Source Files\Template</Filter>
+    </ClCompile>
+    <ClCompile Include="HexEdit\XMLParser.cpp">
+      <Filter>Source Files\Template</Filter>
+    </ClCompile>
+    <ClCompile Include="UTDockablePanes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ErrorStatsDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="USBTrace.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AddCommentDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Buffer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CapturePref.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DeviceClassManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DriverMon.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ExportDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FilterDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Info.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InfoGen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IrpUrbTextUtils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="log.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PerfDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Registration.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SearchDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SerialNumDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SFHelper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Splash.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TriggerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="USBTrace.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="USBTraceDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="USBTraceView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="USBView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UtDrvCtl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HexEdit.h">
+      <Filter>Header Files\HexEditHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="HexEdit\hexeditbase.h">
+      <Filter>Header Files\HexEditHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="ntddk.h">
+      <Filter>Header Files\DDK</Filter>
+    </ClInclude>
+    <ClInclude Include="ntdef.h">
+      <Filter>Header Files\DDK</Filter>
+    </ClInclude>
+    <ClInclude Include="ntstatus.h">
+      <Filter>Header Files\DDK</Filter>
+    </ClInclude>
+    <ClInclude Include="usb.h">
+      <Filter>Header Files\DDK</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\usb100.h">
+      <Filter>Header Files\DDK</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\usbioctl.h">
+      <Filter>Header Files\DDK</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\usbiodef.h">
+      <Filter>Header Files\DDK</Filter>
+    </ClInclude>
+    <ClInclude Include="wdm.h">
+      <Filter>Header Files\DDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SimpleBrowser\SimpleBrowser.h">
+      <Filter>Header Files\SimpleBrowserHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="HLinkCtrl\Hlinkctl.h">
+      <Filter>Header Files\HLinkCtrlHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="smtp\Smtp.h">
+      <Filter>Header Files\SMTPHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="CPPToolTip\CeXDib.h">
+      <Filter>Header Files\CPPToolTipHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="CPPToolTip\PPDrawManager.h">
+      <Filter>Header Files\CPPToolTipHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="CPPToolTip\PPHtmlDrawer.h">
+      <Filter>Header Files\CPPToolTipHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="CPPToolTip\PPTooltip.h">
+      <Filter>Header Files\CPPToolTipHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="SysInfo\cpu_info.h">
+      <Filter>Header Files\SysInfoHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="SysInfo\Dtwinver.h">
+      <Filter>Header Files\SysInfoHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="SysInfo\SysInfoDefs.h">
+      <Filter>Header Files\SysInfoHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="ErrorReport.h">
+      <Filter>Header Files\ErrorReportingHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="ReportForm.h">
+      <Filter>Header Files\ErrorReportingHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Graph\2DPushGraph.h">
+      <Filter>Header Files\GraphHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="TemplateListDlg.h">
+      <Filter>Header Files\TemplateHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="HexEdit\xmlparser.h">
+      <Filter>Header Files\TemplateHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="UTDockablePanes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ErrorStatsDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\37_ico_1.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\class.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\computer.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\devobj.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\disabled.cur">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\dot.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Find_ico_2.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\hc.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\HLINK.CUR">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\HLNKURL.ICO">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\hub.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\ico00001.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\ico00002.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\icon1.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\icon2.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\info.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\My Computer_ico_1.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\My Computer_ico_2.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\port.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\sn_info.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\sn_stack.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\sn_struct.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\splash.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\stack.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\start.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\struct.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Toolbar.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Toolbar_GR.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Toolbar_HT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Toolbar_TC.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\usb.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\USBTrace.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\USBTrace.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\USBTraceDoc.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\wi0054-32.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="ReadMe.txt" />
+    <None Include="res\icon1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\icon2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="inc\usb.ids.txt" />
+    <None Include="res\aero_ew.cur">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\aero_ns.cur">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>

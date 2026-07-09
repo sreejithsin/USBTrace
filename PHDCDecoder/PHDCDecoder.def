@@ -1,0 +1,6 @@
+; PHDCDecoder.def : Declares the module parameters for the DLL.
+
+LIBRARY      "PHDCDecoder"
+
+EXPORTS
+    ; Explicit exports can go here

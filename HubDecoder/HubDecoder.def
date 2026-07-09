@@ -1,0 +1,7 @@
+; HubDecoder.def : Declares the module parameters for the DLL.
+
+LIBRARY      "HubDecoder"
+DESCRIPTION  'HubDecoder Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here

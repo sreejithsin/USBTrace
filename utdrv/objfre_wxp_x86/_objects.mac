@@ -1,0 +1,53 @@
+MUI_386_OBJECTS= \
+    $(_OBJ_DIR)\i386\utdrv.res
+
+386_OBJECTS= \
+    $(_OBJ_DIR)\i386\utdrv.res \
+    $(_OBJ_DIR)\i386\init.obj \
+    $(_OBJ_DIR)\i386\ioctl.obj \
+    $(_OBJ_DIR)\i386\util.obj \
+    $(_OBJ_DIR)\i386\read.obj \
+    $(_OBJ_DIR)\i386\queue.obj \
+    $(_OBJ_DIR)\i386\debug.obj \
+    $(_OBJ_DIR)\i386\log.obj
+
+MUI_IA64_OBJECTS= \
+    $(_OBJ_DIR)\ia64\utdrv.res
+
+IA64_OBJECTS= \
+    $(_OBJ_DIR)\ia64\utdrv.res \
+    $(_OBJ_DIR)\ia64\init.obj \
+    $(_OBJ_DIR)\ia64\ioctl.obj \
+    $(_OBJ_DIR)\ia64\util.obj \
+    $(_OBJ_DIR)\ia64\read.obj \
+    $(_OBJ_DIR)\ia64\queue.obj \
+    $(_OBJ_DIR)\ia64\debug.obj \
+    $(_OBJ_DIR)\ia64\log.obj
+
+MUI_AMD64_OBJECTS= \
+    $(_OBJ_DIR)\amd64\utdrv.res
+
+AMD64_OBJECTS= \
+    $(_OBJ_DIR)\amd64\utdrv.res \
+    $(_OBJ_DIR)\amd64\asmroutines.obj \
+    $(_OBJ_DIR)\amd64\init.obj \
+    $(_OBJ_DIR)\amd64\ioctl.obj \
+    $(_OBJ_DIR)\amd64\util.obj \
+    $(_OBJ_DIR)\amd64\read.obj \
+    $(_OBJ_DIR)\amd64\queue.obj \
+    $(_OBJ_DIR)\amd64\debug.obj \
+    $(_OBJ_DIR)\amd64\log.obj
+
+MUI_ARM_OBJECTS= \
+    $(_OBJ_DIR)\arm\utdrv.res
+
+ARM_OBJECTS= \
+    $(_OBJ_DIR)\arm\utdrv.res \
+    $(_OBJ_DIR)\arm\init.obj \
+    $(_OBJ_DIR)\arm\ioctl.obj \
+    $(_OBJ_DIR)\arm\util.obj \
+    $(_OBJ_DIR)\arm\read.obj \
+    $(_OBJ_DIR)\arm\queue.obj \
+    $(_OBJ_DIR)\arm\debug.obj \
+    $(_OBJ_DIR)\arm\log.obj
+

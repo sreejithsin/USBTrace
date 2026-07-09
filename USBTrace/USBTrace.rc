@@ -1,0 +1,1009 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\USBTrace.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#if !defined(_AFXDLL)\r\n"
+    "#include ""afxribbon.rc""              // MFC ribbon and control bar resources\r\n"
+    "#endif\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\USBTrace.ico"
+IDI_USB                 ICON                    "res\\usb.ico"
+IDI_HLINK_URL           ICON                    "res\\hlnkurl.ico"
+IDI_ERRORLOG_ICON       ICON                    "res\\wi0054-32.ico"
+IDI_HC                  ICON                    "res\\hc.ico"
+IDI_HUB                 ICON                    "res\\hub.ico"
+IDI_COMPUTER            ICON                    "res\\computer.ico"
+IDI_STRUCT              ICON                    "res\\struct.ico"
+IDI_STACK2              ICON                    "res\\stack.ico"
+IDI_INFO                ICON                    "res\\info.ico"
+IDI_PORT                ICON                    "res\\port.ico"
+IDI_DRIVER              ICON                    "res\\37_ico_1.ico"
+IDI_DEVOBJ              ICON                    "res\\devobj.ico"
+IDI_CLASS               ICON                    "res\\class.ico"
+IDI_DOT                 ICON                    "res\\dot.ico"
+IDR_USBTRATYPE          ICON                    "res\\USBTraceDoc.ico"
+IDI_BLANK               ICON                    "res\\ico00002.ico"
+IDI_COMMENT             ICON                    "res\\icon2.ico"
+IDI_START               ICON                    "res\\start.ico"
+IDI_INFOVIEW            ICON                    "res\\icon1.ico"
+IDI_BUFFER              ICON                    "res\\ico00001.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME           BITMAP                  "res\\Toolbar.bmp"
+IDB_SPLASH              BITMAP                  "res\\splash.bmp"
+IDB_TOOLBAR_TC          BITMAP                  "res\\Toolbar_TC.bmp"
+IDB_TOOLBAR_HOT         BITMAP                  "res\\Toolbar_HT.bmp"
+IDB_TOOLBAR_GREYED      BITMAP                  "res\\Toolbar_GR.bmp"
+IDB_CAP_ON              BITMAP                  "res\\icon1.bmp"
+IDB_CAP_OFF             BITMAP                  "res\\icon2.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR 16, 16
+BEGIN
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_FILE_EXPORT
+    SEPARATOR
+    BUTTON      ID_CAPTURE_START
+    BUTTON      ID_CAPTURE_STOP
+    SEPARATOR
+    BUTTON      ID_CAPTURE_NEXT_DEVICE
+    BUTTON      ID_CAPTURE_ENTIRE_DEVICESTACK
+    SEPARATOR
+    BUTTON      ID_AUTOSCROLL
+    BUTTON      ID_EDIT_CLEAR
+    SEPARATOR
+    BUTTON      ID_FILE_REFRESH
+    BUTTON      ID_TOOLTIPS
+    SEPARATOR
+    BUTTON      ID_EDIT_SEARCH
+    BUTTON      ID_EDIT_FILTER
+    BUTTON      ID_EDIT_TRIGGER
+    SEPARATOR
+    BUTTON      ID_PERF_STATISTICS
+    SEPARATOR
+    BUTTON      ID_SHOW_USBVIEW
+    BUTTON      ID_SHOW_INFO
+    BUTTON      ID_SHOW_BUFFER
+    SEPARATOR
+    BUTTON      ID_HELP_HELP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...",                 ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "&Export Utility",             ID_FILE_EXPORT
+        MENUITEM SEPARATOR
+        MENUITEM "&Refresh device tree",        ID_FILE_REFRESH
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "Capture"
+    BEGIN
+        MENUITEM "&Start Capture",              ID_CAPTURE_START
+        MENUITEM "Sto&p Capture",               ID_CAPTURE_STOP
+        MENUITEM SEPARATOR
+        MENUITEM "&Capture Hot Plugged Devices", ID_CAPTURE_NEXT_DEVICE
+        MENUITEM "Capture &Entire Device Stack", ID_CAPTURE_ENTIRE_DEVICESTACK
+        MENUITEM SEPARATOR
+        MENUITEM "Capture Directly to &File",   ID_CAPTURE_TOFILE
+        MENUITEM SEPARATOR
+        MENUITEM "Capture in &Background",      ID_CAPTURE_BACKGROUND
+        MENUITEM "Capture C&ontinuously",       ID_CAPTURE_NONSTOP
+        MENUITEM SEPARATOR
+        MENUITEM "C&lear all  selected devices", ID_CLEAR_ALL_SELECTION
+        MENUITEM SEPARATOR
+        MENUITEM "Set Capture Buffer &Size",    32875
+        POPUP "Set &Time Stamp Type"
+        BEGIN
+            MENUITEM "&Precision - Sec : MicroSec", ID_TS_PRECISION, CHECKED
+            MENUITEM "&System - HH:MM:SS:mS",       ID_TS_SYSTEM
+        END
+    END
+    POPUP "&Log"
+    BEGIN
+        MENUITEM "&Clear Log \tCtrl+X",         ID_EDIT_CLEAR
+        MENUITEM "&Auto Scroll",                ID_AUTOSCROLL
+        MENUITEM SEPARATOR
+        MENUITEM "&Search \tCtrl+F",            ID_EDIT_SEARCH
+        MENUITEM "&Filter",                     ID_EDIT_FILTER
+        MENUITEM "Set &Trigger",                ID_EDIT_TRIGGER
+        MENUITEM SEPARATOR
+        MENUITEM "Add Comment",                 ID__ADDCOMMENT
+        MENUITEM "Remove Comment",              ID__REMOVECOMMENT
+        MENUITEM "Toggle BookMark \tCtrl+F2",   ID__BOOKMARK
+        MENUITEM SEPARATOR
+        MENUITEM "Set as 'time &0' request",    ID_SET_TIMEZERO
+        MENUITEM SEPARATOR
+        MENUITEM "Sho&w ToolTips",              ID_TOOLTIPS
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Toolbar",                    ID_VIEW_TOOLBAR
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+        MENUITEM SEPARATOR
+        MENUITEM "D&evice View",                ID_SHOW_USBVIEW
+        MENUITEM "I&nfo",                       ID_SHOW_INFO
+        MENUITEM "&Buffer",                     ID_SHOW_BUFFER
+        MENUITEM SEPARATOR
+        MENUITEM "&Performance Stats",          ID_PERF_STATISTICS
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&Help Contents \tF1",         ID_HELP_HELP
+        MENUITEM SEPARATOR
+        MENUITEM "Send &Error Report to SysNucleus", ID_HELP_SENDLOG
+        MENUITEM SEPARATOR
+        MENUITEM "Check for Updates",           ID_HELP_CHECKFORUPDATES
+        MENUITEM SEPARATOR
+        MENUITEM "&About USBTrace...",          ID_APP_ABOUT
+    END
+END
+
+IDR_HLINK_POPUP MENU
+BEGIN
+    POPUP "_POPUP_"
+    BEGIN
+        MENUITEM "&Open",                       ID_POPUP_OPEN
+        MENUITEM "Copy Shor&tcut",              ID_POPUP_COPYSHORTCUT
+        MENUITEM "Add to &Favorites",           ID_POPUP_ADDTOFAVORITES
+        MENUITEM "Add to &Desktop",             ID_POPUP_ADDTODESKTOP
+        MENUITEM "P&roperties",                 ID_POPUP_PROPERTIES
+    END
+END
+
+IDR_VIEW_MENU MENU
+BEGIN
+    POPUP "_POPUP_"
+    BEGIN
+        MENUITEM "Resize columns to fit",       ID_RESIZE_COLUMNS
+        MENUITEM SEPARATOR
+        MENUITEM "Add Comment",                 ID__ADDCOMMENT
+        MENUITEM "Remove Comment",              ID__REMOVECOMMENT
+        MENUITEM "Edit Comment",                32957
+        MENUITEM "Toggle BookMark \tCtrl+F2",   ID__BOOKMARK
+        MENUITEM SEPARATOR
+        MENUITEM "Set as 'time 0' request",     ID_SET_TIMEZERO
+        MENUITEM SEPARATOR
+        MENUITEM "Show/Hide tooltips",          ID_TOOLTIPS
+        MENUITEM "&Clear Log \tCtrl+X",         ID_EDIT_CLEAR
+        MENUITEM SEPARATOR
+        MENUITEM "&Search \tCtrl+F",            ID_EDIT_SEARCH
+        MENUITEM "Filter",                      ID_EDIT_FILTER
+        MENUITEM SEPARATOR
+        MENUITEM "Export..",                    ID_FILE_EXPORT
+        MENUITEM "View perf stats",             ID_PERF_STATISTICS
+    END
+    POPUP "_POPUP_"
+    BEGIN
+        MENUITEM "Export device information",   ID_EXPORT_DEVINFO
+    END
+END
+
+IDR_PERF_STATS MENU
+BEGIN
+    POPUP "EXPORT"
+    BEGIN
+        MENUITEM "&Export",                     ID_EXPORT_PERF_STATS
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    "X",            ID_EDIT_CLEAR,          VIRTKEY, CONTROL, NOINVERT
+    "F",            ID_EDIT_SEARCH,         VIRTKEY, CONTROL, NOINVERT
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL, NOINVERT
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL, NOINVERT
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL, NOINVERT
+    VK_F1,          ID_HELP_HELP,           VIRTKEY, NOINVERT
+    VK_F2,          ID__BOOKMARK,           VIRTKEY, CONTROL, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 216, 145
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About USBTrace"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,13,29,21,20
+    LTEXT           "USBTrace Version ",IDC_STATIC,54,9,60,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2004-2012 SysNucleus",IDC_COPYRIGHT_STATIC,54,22,123,19
+    LTEXT           "",IDC_VERSION_STATIC,119,9,35,8
+    LTEXT           "This product is licensed to",IDC_LICENSE_STATIC,54,50,155,24
+    PUSHBUTTON      "Ok",IDOK,76,123,63,19
+    LTEXT           "",IDC_SUPPORT_STATIC,76,89,98,8
+    LTEXT           "",IDC_WEBSITE_STATIC,76,102,98,8
+    LTEXT           "Support : ",IDC_STATIC,41,89,29,8
+    LTEXT           "Web :",IDC_STATIC,50,102,21,8
+    GROUPBOX        "",IDC_STATIC,2,0,213,80
+    GROUPBOX        "",IDC_STATIC,1,80,213,38
+END
+
+IDD_USBVIEW_DIALOG DIALOGEX 0, 0, 178, 89
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD | WS_VISIBLE | WS_CLIPCHILDREN
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "Tab1",IDC_USBVIEW_TAB,"SysTabControl32",0x0,0,0,176,16,WS_EX_CLIENTEDGE
+    CONTROL         "Tree1",IDC_USBVIEW_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_CHECKBOXES | TVS_NONEVENHEIGHT | WS_BORDER | WS_HSCROLL | WS_TABSTOP,0,16,176,73
+    CONTROL         "Tree1",IDC_DRIVERVIEW_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_CHECKBOXES | TVS_NONEVENHEIGHT | NOT WS_VISIBLE | WS_BORDER | WS_HSCROLL | WS_TABSTOP,0,16,175,73
+END
+
+IDD_BUFFER_DIALOG DIALOG 0, 0, 159, 72
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD | WS_VISIBLE | WS_CLIPCHILDREN
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_BUFFER_EDIT,0,0,159,71,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL
+END
+
+IDD_INFO_DIALOG DIALOGEX 0, 0, 144, 144
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD | WS_VISIBLE | WS_CLIPCHILDREN
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "Tab1",IDC_INFO_TAB,"SysTabControl32",0x0,0,0,143,13
+    CONTROL         "Tree1",IDC_IRP_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | TVS_DISABLEDRAGDROP | NOT WS_VISIBLE | WS_BORDER | WS_TABSTOP,0,11,143,133
+    CONTROL         "Tree1",IDC_STACK_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | TVS_DISABLEDRAGDROP | NOT WS_VISIBLE | WS_BORDER | WS_TABSTOP,0,12,143,133
+    CONTROL         "Tree1",IDC_URB_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | TVS_DISABLEDRAGDROP | NOT WS_VISIBLE | WS_BORDER | WS_TABSTOP,0,12,143,133
+    CTEXT           "<Info View>",IDC_INFOVIEW,1,15,142,128,NOT WS_VISIBLE,WS_EX_STATICEDGE
+    CTEXT           "<Class View>",IDC_CLASSVIEW,0,15,142,128,NOT WS_VISIBLE,WS_EX_STATICEDGE
+END
+
+IDD_SEARCH_DIALOG DIALOGEX 0, 0, 279, 294
+STYLE DS_SYSMODAL | DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Search"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_SEARCH_EDIT,52,14,174,12,ES_AUTOHSCROLL
+    CONTROL         "Ascii",IDC_ASCII_RADIO,"Button",BS_AUTORADIOBUTTON | WS_GROUP,84,30,31,10
+    CONTROL         "Unicode",IDC_UNICODE_RADIO,"Button",BS_AUTORADIOBUTTON,119,30,43,10
+    CONTROL         "Hex",IDC_HEX_RADIO,"Button",BS_AUTORADIOBUTTON,165,30,29,10
+    COMBOBOX        IDC_STATUS_COMBO,15,69,69,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Tree1",IDC_REQUST_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | TVS_CHECKBOXES | WS_BORDER | WS_HSCROLL | WS_TABSTOP,11,109,258,144
+    PUSHBUTTON      "Find &Next",IDC_NEXT_BUTTON,49,268,55,16
+    PUSHBUTTON      "Find &Prev",IDC_PREV_BUTTON,110,268,55,16
+    CONTROL         "&Wrap Search",IDC_WRAP_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,172,272,57,10
+    GROUPBOX        "Search Buffer",IDC_STATIC,4,1,271,42
+    GROUPBOX        "Select request types to search",IDC_STATIC,5,96,269,163
+    GROUPBOX        "",IDC_STATIC,5,259,269,30
+    LTEXT           "Direction",IDC_STATIC,93,59,42,8
+    GROUPBOX        "Search requests with",IDC_STATIC,5,46,270,46
+    EDITTEXT        IDC_SEARCH_ASCII_EDIT,52,14,174,12,ES_AUTOHSCROLL
+    COMBOBOX        IDC_DIR_COMBO,93,69,69,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DATA_COMBO,171,69,92,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Data",IDC_STATIC,171,59,42,8
+    LTEXT           "Status",IDC_STATIC,16,59,42,8
+END
+
+IDD_FILTER_DIALOG DIALOGEX 0, 0, 277, 317
+STYLE DS_SYSMODAL | DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION
+CAPTION "Filter"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    CONTROL         "Tree1",IDC_REQUST_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | TVS_CHECKBOXES | WS_BORDER | WS_HSCROLL | WS_TABSTOP,8,126,262,148
+    PUSHBUTTON      "&OK",IDC_APPLY_BUTTON,49,291,54,17
+    CONTROL         "&Use Filter",IDC_FILTER_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,182,293,47,13
+    GROUPBOX        "",IDC_STATIC,3,280,272,34
+    PUSHBUTTON      "&Apply to Buffer",IDC_APPLY_BUFFER_BUTTON,111,291,61,17
+    GROUPBOX        "Select requests to include",IDC_STATIC,3,113,272,167
+    COMBOBOX        IDC_STATUS_COMBO,14,26,69,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Status",IDC_STATIC,14,16,42,8
+    COMBOBOX        IDC_DIR_COMBO,93,26,69,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Direction",IDC_STATIC,93,16,42,8
+    COMBOBOX        IDC_DATA_COMBO,172,26,92,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Data",IDC_STATIC,171,16,42,8
+    GROUPBOX        "Display requests with",IDC_STATIC,3,2,272,50
+    GROUPBOX        "Endpoints (optional)",IDC_STATIC,3,56,272,54
+    EDITTEXT        IDC_ENDPOINT_EDIT,40,81,197,12,ES_AUTOHSCROLL
+    LTEXT           "Endpoint addresses (hex) to include..",IDC_STATIC,41,70,164,8
+    RTEXT           "Separate by commas (Example: 1,2,81)",IDC_STATIC,60,96,166,8
+END
+
+IDD_REG_DIALOG DIALOG 0, 0, 313, 97
+STYLE DS_SETFONT | DS_MODALFRAME | DS_3DLOOK | WS_POPUP | WS_CAPTION
+CAPTION "USBTrace Evaluation"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "&Continue Evaluation",IDC_EVALUATE_BUTTON,7,67,73,19
+    PUSHBUTTON      "&Register USBTrace",IDC_REGISTER_BUTTON,84,67,73,19
+    PUSHBUTTON      "&Buy USBTrace",IDC_BUY_BUTTON,160,67,73,19
+    PUSHBUTTON      "&Exit",IDC_EXIT_BUTTON,252,67,54,19
+    ICON            IDR_MAINFRAME,IDC_STATIC,25,8,20,20
+    GROUPBOX        "",IDC_STATIC,3,57,235,33
+    LTEXT           "This is an evaluation version of USBTrace",IDC_STATIC,89,6,133,8
+    LTEXT           "30",IDC_DAYSREM_STATIC,84,25,9,8
+    LTEXT           "Days Remaining  &&  Capture limit is 256KB",IDC_STATIC,96,25,133,8
+    CONTROL         "Progress1",IDC_EVAL_PROGRESS,"msctls_progress32",WS_BORDER,3,39,305,14
+END
+
+IDD_SERIALNUMBER_DIALOG DIALOGEX 0, 0, 236, 67
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Register USBTrace"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    PUSHBUTTON      "..",ID_BROWSE_BUTTON,197,17,26,14
+    DEFPUSHBUTTON   "&Register",ID_REGISTER_BUTTON,43,48,65,16
+    PUSHBUTTON      "Cancel",IDCANCEL,127,48,65,16
+    GROUPBOX        "Select License File",IDC_STATIC,6,4,224,39
+    EDITTEXT        IDC_LICENSE_FILE_EDIT,17,17,175,15,ES_AUTOHSCROLL | ES_READONLY
+END
+
+IDD_HLINK_PROPERTIES DIALOG 0, 0, 207, 169
+STYLE DS_SETFONT | WS_CHILD | WS_CAPTION
+CAPTION "General"
+FONT 8, "MS Sans Serif"
+BEGIN
+    ICON            IDI_HLINK_URL,IDC_STATIC,7,7,18,20
+    EDITTEXT        IDC_NAME,44,14,156,25,ES_MULTILINE | ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER | NOT WS_TABSTOP
+    CONTROL         "",IDC_STATIC,"Static",SS_ETCHEDHORZ,7,44,193,1
+    LTEXT           "Address (URL):",IDC_URL_PROMPT,7,60,28,24
+    EDITTEXT        IDC_URL,44,63,156,14,ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER | NOT WS_TABSTOP
+END
+
+IDD_SENDLOG_DIALOG DIALOGEX 0, 0, 257, 111
+STYLE DS_SETFONT | DS_MODALFRAME | DS_3DLOOK | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "USBTrace : Send Error Report"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    PUSHBUTTON      "Add details (Optional)",IDC_ADDDETAIL_BUTTON,149,44,95,17
+    PUSHBUTTON      "Send Error Report",IDC_SENDLOG_BUTTON,34,75,74,17
+    PUSHBUTTON      "Ignore",IDC_DONTSEND_BUTTON,148,75,74,17
+    CTEXT           "-> Ready to send error log to SysNucleus <-",IDC_MESSAGE_STATIC,1,100,254,10,SS_SUNKEN
+    CTEXT           "USBTrace has recovered from a serious error.",IDC_TITLE_STATIC,46,8,165,8
+    LTEXT           "Add your own description of the problem",IDC_STATIC,13,50,129,8
+    LTEXT           "Please help us to make USBTrace better by sending the error log to us. ",IDC_STATIC,30,20,223,9
+    GROUPBOX        "",IDC_STATIC,1,65,256,32
+    GROUPBOX        "",IDC_STATIC,1,35,256,32
+    GROUPBOX        "",IDC_STATIC,1,1,256,36
+    ICON            IDI_ERRORLOG_ICON,IDC_STATIC,5,10,20,20
+END
+
+IDD_EXPORT_DIALOG DIALOGEX 0, 0, 235, 105
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Export Utility"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    PUSHBUTTON      "..",IDC_BROWSE_BUTTON,205,21,16,12
+    EDITTEXT        IDC_FILENAME_EDIT,12,21,189,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_STARTNO_EDIT,120,60,30,12,ES_AUTOHSCROLL | ES_NUMBER | WS_GROUP
+    EDITTEXT        IDC_ENDNO_EDIT,168,60,30,12,ES_AUTOHSCROLL | ES_NUMBER | WS_GROUP
+    PUSHBUTTON      "Export",IDC_EXPORT_BUTTON,178,85,51,16
+    GROUPBOX        "Export File  (HTML, XML,TEXT or CSV)",IDC_STATIC,6,5,222,37
+    GROUPBOX        "Range of captured data to export",IDC_STATIC,6,46,222,34
+    LTEXT           "From sequence number ",IDC_STATIC,37,61,75,8
+    LTEXT           "to",IDC_STATIC,156,62,8,8
+    CONTROL         "Progress1",IDC_EXPORT_PROGRESS,"msctls_progress32",WS_BORDER,6,86,167,14
+END
+
+IDD_TRIGGER_DIALOG DIALOGEX 0, 0, 276, 267
+STYLE DS_SYSMODAL | DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION
+CAPTION "Trigger"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    CONTROL         "Tree1",IDC_REQUST_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | TVS_CHECKBOXES | WS_BORDER | WS_HSCROLL | WS_TABSTOP,5,71,264,159
+    PUSHBUTTON      "&OK",IDC_APPLY_BUTTON,65,243,63,17
+    CONTROL         "&Activate Trigger",IDC_TRIGGER_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,144,244,68,13
+    GROUPBOX        "Select Trigger Conditions",IDC_STATIC,1,2,273,233
+    GROUPBOX        "",IDC_STATIC,1,234,273,31
+    LTEXT           "Select Requests",IDC_STATIC,6,58,56,8
+    COMBOBOX        IDC_STATUS_COMBO,15,29,69,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Status",IDC_STATIC,15,19,42,8
+    COMBOBOX        IDC_DIR_COMBO,92,28,69,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Direction",IDC_STATIC,92,19,42,8
+    COMBOBOX        IDC_DATA_COMBO,169,28,92,56,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Data",IDC_STATIC,169,19,42,8
+    GROUPBOX        "",IDC_STATIC,5,10,262,43
+END
+
+IDD_USERDETAILS_DIALOG DIALOGEX 0, 0, 283, 215
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Add details"
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_NAME_EDIT,7,14,132,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EMAIL_EDIT,7,46,133,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ERRORDESC_EDIT,7,79,266,109,ES_MULTILINE | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL
+    PUSHBUTTON      "Add",IDC_ADD_BUTTON,161,193,52,19
+    PUSHBUTTON      "Cancel",IDCANCEL,217,193,57,19
+    LTEXT           "Name",IDC_STATIC,7,3,133,8
+    LTEXT           "Email Address",IDC_STATIC,7,36,133,8
+    LTEXT           "Problem Description",IDC_STATIC,7,67,133,8
+END
+
+IDD_PERF_DIALOG DIALOGEX 0, 0, 435, 297
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Performance Statistics"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "List2",IDC_PEFF_LIST,"SysListView32",LVS_REPORT | WS_TABSTOP,7,5,421,87
+    COMBOBOX        IDC_COMBO_READWRITE,7,246,80,53,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "<",IDC_BUTTON_LEFT,201,246,15,18,0,WS_EX_STATICEDGE
+    PUSHBUTTON      ">",IDC_BUTTON_RIGHT,219,246,15,18,0,WS_EX_STATICEDGE
+    DEFPUSHBUTTON   "&Close",IDOK,368,272,60,19
+    CONTROL         "",IDC_PERF_GRAPH,"Static",SS_BLACKFRAME,7,99,421,141
+    LTEXT           "-----------> Packets",IDC_STATIC,366,246,55,8
+    DEFPUSHBUTTON   "&Export",IDEXPORT,303,272,60,19
+    DEFPUSHBUTTON   "Error &Stats",ID_ERRORSTATS_BUTTON,238,272,60,19
+END
+
+IDD_CAPSETTINGS_DIALOG DIALOGEX 0, 0, 179, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Set capture buffer size"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,68,42,50,17
+    PUSHBUTTON      "Cancel",IDCANCEL,123,42,50,17
+    EDITTEXT        IDC_CAPBUFF_SIZE_EDIT,89,15,48,13,ES_AUTOHSCROLL
+    LTEXT           "MB",IDC_STATIC,142,17,13,12
+    LTEXT           "Capture Buffer Size ",IDC_STATIC,19,17,70,8
+END
+
+IDD_ADD_COMMENT DIALOGEX 0, 0, 167, 107
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "USBTrace"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_COMMENT_EDIT,3,17,159,68,ES_MULTILINE | ES_AUTOVSCROLL | ES_WANTRETURN,WS_EX_LEFTSCROLLBAR
+    DEFPUSHBUTTON   "&Add",IDOK,30,90,50,14
+    PUSHBUTTON      "&Cancel",IDCANCEL,86,90,50,14
+    LTEXT           "Add Comment :",IDC_STATIC_ADDCOMMENT,3,5,67,12
+END
+
+IDD_TEMPLATE_DIALOG DIALOGEX 0, 0, 200, 193
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Data Templates"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    COMBOBOX        IDC_TEMPLATELIST,59,9,116,135,CBS_DROPDOWN | CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_LIST_DISPLAY,"SysListView32",LVS_REPORT | LVS_SHOWSELALWAYS | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,11,33,177,129,WS_EX_RIGHT
+    DEFPUSHBUTTON   "&Close",IDOK,70,172,59,16
+    LTEXT           "Template:",IDC_TEMPLATE_NAME,23,11,32,12
+END
+
+IDD_ERRORSTATS_DIALOG DIALOGEX 0, 0, 412, 204
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Error Stats"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,346,178,59,19
+    CONTROL         "",IDC_ERRROR_LIST,"SysListView32",LVS_REPORT | WS_TABSTOP,7,6,398,167
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 3,0,1,82
+ PRODUCTVERSION 3,0,1,82
+ FILEFLAGSMASK 0x1fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "SysNucleus"
+            VALUE "FileDescription", "USBTrace Application"
+            VALUE "FileVersion", "3.0.1.82"
+            VALUE "InternalName", "USBTrace"
+            VALUE "LegalCopyright", "Copyright (C) 2004-2014, SysNucleus, All Rights Reserved."
+            VALUE "OriginalFilename", "USBTrace.EXE"
+            VALUE "ProductName", "USBTrace Application"
+            VALUE "ProductVersion", "3.0.1.82"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_HLINK               CURSOR                  "res\\HLINK.CUR"
+IDC_DISABLED_HLINK      CURSOR                  "res\\disabled.cur"
+AFX_IDC_HSPLITBAR       CURSOR                  "res\\aero_ew.cur"
+AFX_IDC_VSPLITBAR       CURSOR                  "res\\aero_ns.cur"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 136
+    END
+
+    IDD_USBVIEW_DIALOG, DIALOG
+    BEGIN
+    END
+
+    IDD_SEARCH_DIALOG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 290
+    END
+
+    IDD_FILTER_DIALOG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 275
+    END
+
+    IDD_SERIALNUMBER_DIALOG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 215
+        BOTTOMMARGIN, 58
+    END
+
+    IDD_SENDLOG_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 250
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 104
+    END
+
+    IDD_EXPORT_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 98
+    END
+
+    IDD_TRIGGER_DIALOG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 274
+        BOTTOMMARGIN, 265
+    END
+
+    IDD_USERDETAILS_DIALOG, DIALOG
+    BEGIN
+    END
+
+    IDD_PERF_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 428
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 290
+    END
+
+    IDD_CAPSETTINGS_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 172
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 55
+    END
+
+    IDD_ADD_COMMENT, DIALOG
+    BEGIN
+    END
+
+    IDD_TEMPLATE_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 193
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 186
+    END
+
+    IDD_ERRORSTATS_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 405
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 197
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_TRIGGER_DIALOG DLGINIT
+BEGIN
+    IDC_STATUS_COMBO, 0x403, 8, 0
+0x7553, 0x6363, 0x7365, 0x0073, 
+    IDC_STATUS_COMBO, 0x403, 6, 0
+0x7245, 0x6f72, 0x0072, 
+    IDC_STATUS_COMBO, 0x403, 15, 0
+0x7553, 0x6563, 0x7373, 0x2620, 0x4520, 0x7272, 0x726f, "\000" 
+    IDC_DIR_COMBO, 0x403, 3, 0
+0x4e49, "\000" 
+    IDC_DIR_COMBO, 0x403, 4, 0
+0x554f, 0x0054, 
+    IDC_DIR_COMBO, 0x403, 9, 0
+0x4e49, 0x2620, 0x4f20, 0x5455, "\000" 
+    IDC_DATA_COMBO, 0x403, 10, 0
+0x6957, 0x6874, 0x4420, 0x7461, 0x0061, 
+    IDC_DATA_COMBO, 0x403, 13, 0
+0x6957, 0x6874, 0x756f, 0x2074, 0x6144, 0x6174, "\000" 
+    IDC_DATA_COMBO, 0x403, 20, 0
+0x6957, 0x6874, 0x2620, 0x5720, 0x7469, 0x6f68, 0x7475, 0x4420, 0x7461, 
+0x0061, 
+    0
+END
+
+IDD_FILTER_DIALOG DLGINIT
+BEGIN
+    IDC_STATUS_COMBO, 0x403, 8, 0
+0x7553, 0x6363, 0x7365, 0x0073, 
+    IDC_STATUS_COMBO, 0x403, 6, 0
+0x7245, 0x6f72, 0x0072, 
+    IDC_STATUS_COMBO, 0x403, 15, 0
+0x7553, 0x6563, 0x7373, 0x2620, 0x4520, 0x7272, 0x726f, "\000" 
+    IDC_DIR_COMBO, 0x403, 3, 0
+0x4e49, "\000" 
+    IDC_DIR_COMBO, 0x403, 4, 0
+0x554f, 0x0054, 
+    IDC_DIR_COMBO, 0x403, 9, 0
+0x4e49, 0x2620, 0x4f20, 0x5455, "\000" 
+    IDC_DATA_COMBO, 0x403, 10, 0
+0x6957, 0x6874, 0x4420, 0x7461, 0x0061, 
+    IDC_DATA_COMBO, 0x403, 13, 0
+0x6957, 0x6874, 0x756f, 0x2074, 0x6144, 0x6174, "\000" 
+    IDC_DATA_COMBO, 0x403, 20, 0
+0x6957, 0x6874, 0x2620, 0x5720, 0x7469, 0x6f68, 0x7475, 0x4420, 0x7461, 
+0x0061, 
+    0
+END
+
+IDD_SEARCH_DIALOG DLGINIT
+BEGIN
+    IDC_STATUS_COMBO, 0x403, 8, 0
+0x7553, 0x6363, 0x7365, 0x0073, 
+    IDC_STATUS_COMBO, 0x403, 6, 0
+0x7245, 0x6f72, 0x0072, 
+    IDC_STATUS_COMBO, 0x403, 15, 0
+0x7553, 0x6563, 0x7373, 0x2620, 0x4520, 0x7272, 0x726f, "\000" 
+    IDC_DIR_COMBO, 0x403, 3, 0
+0x4e49, "\000" 
+    IDC_DIR_COMBO, 0x403, 4, 0
+0x554f, 0x0054, 
+    IDC_DIR_COMBO, 0x403, 9, 0
+0x4e49, 0x2620, 0x4f20, 0x5455, "\000" 
+    IDC_DATA_COMBO, 0x403, 10, 0
+0x6957, 0x6874, 0x4420, 0x7461, 0x0061, 
+    IDC_DATA_COMBO, 0x403, 13, 0
+0x6957, 0x6874, 0x756f, 0x2074, 0x6144, 0x6174, "\000" 
+    IDC_DATA_COMBO, 0x403, 20, 0
+0x6957, 0x6874, 0x2620, 0x5720, 0x7469, 0x6f68, 0x7475, 0x4420, 0x7461, 
+0x0061, 
+    0
+END
+
+IDD_PERF_DIALOG DLGINIT
+BEGIN
+    IDC_COMBO_READWRITE, 0x403, 17, 0
+0x6552, 0x6461, 0x5020, 0x7265, 0x6f66, 0x6d72, 0x6e61, 0x6563, "\000" 
+    IDC_COMBO_READWRITE, 0x403, 18, 0
+0x7257, 0x7469, 0x2065, 0x6550, 0x6672, 0x726f, 0x616d, 0x636e, 0x0065, 
+
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// FILE
+//
+
+IDR_USBID_FILE          FILE                    "inc\\usb.ids.txt"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME           "SysNucleus USBTrace\nUTLog\nUSBTrace Log\nUSBTrace Log (*.utl)\n.utl\nUSBTraceLog\nUSBTrace Log"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "USBTrace"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_NEW             "Create a new document\nNew"
+    ID_FILE_OPEN            "Open USBTrace log file\nOpen"
+    ID_FILE_CLOSE           "Close the active document\nClose"
+    ID_FILE_SAVE            "Save captured data\nSave"
+    ID_FILE_SAVE_AS         "Save captured data\nSave As"
+END
+
+STRINGTABLE
+BEGIN
+    ID_APP_ABOUT            "Display program information, version number and copyright\nAbout"
+    ID_APP_EXIT             "Quit the application\nExit"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_MRU_FILE1       "Open this document"
+    ID_FILE_MRU_FILE2       "Open this document"
+    ID_FILE_MRU_FILE3       "Open this document"
+    ID_FILE_MRU_FILE4       "Open this document"
+    ID_FILE_MRU_FILE5       "Open this document"
+    ID_FILE_MRU_FILE6       "Open this document"
+    ID_FILE_MRU_FILE7       "Open this document"
+    ID_FILE_MRU_FILE8       "Open this document"
+    ID_FILE_MRU_FILE9       "Open this document"
+    ID_FILE_MRU_FILE10      "Open this document"
+    ID_FILE_MRU_FILE11      "Open this document"
+    ID_FILE_MRU_FILE12      "Open this document"
+    ID_FILE_MRU_FILE13      "Open this document"
+    ID_FILE_MRU_FILE14      "Open this document"
+    ID_FILE_MRU_FILE15      "Open this document"
+    ID_FILE_MRU_FILE16      "Open this document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_NEXT_PANE            "Switch to the next window pane\nNext Pane"
+    ID_PREV_PANE            "Switch back to the previous window pane\nPrevious Pane"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WINDOW_SPLIT         "Split the active window into panes\nSplit"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEAR           "Clear Log\nClear"
+    ID_EDIT_CLEAR_ALL       "Erase everything\nErase All"
+    ID_EDIT_COPY            "Copy the selection and put it on the Clipboard\nCopy"
+    ID_EDIT_CUT             "Cut the selection and put it on the Clipboard\nCut"
+    ID_EDIT_FIND            "Find the specified text\nFind"
+    ID_EDIT_PASTE           "Insert Clipboard contents\nPaste"
+    ID_EDIT_REPEAT          "Repeat the last action\nRepeat"
+    ID_EDIT_REPLACE         "Replace specific text with different text\nReplace"
+    ID_EDIT_SELECT_ALL      "Select the entire document\nSelect All"
+    ID_EDIT_UNDO            "Undo the last action\nUndo"
+    ID_EDIT_REDO            "Redo the previously undone action\nRedo"
+END
+
+STRINGTABLE
+BEGIN
+    ID_VIEW_TOOLBAR         "Show or hide the toolbar\nToggle ToolBar"
+    ID_VIEW_STATUS_BAR      "Show or hide the status bar\nToggle StatusBar"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+    ID_INDICATOR_FILTER     "Filter  :  [OFF]"
+    ID_INDICATOR_CAPTURE    "Capturing..                      "
+    ID_INDICATOR_HOTPLUG_CAPTURE "Hotplug Capture  : [OFF]"
+    ID_INDICATOR_CAPTUREBG  "Background Capture : [OFF]"
+    ID_INDICATOR_CAPTURENONSTOP "Continuous Capture : [OFF]"
+    ID_INDICATOR_TRIGGER    "Trigger : [OFF]"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CAPTURE_NEXT_DEVICE  "Capture device enumeration\nCapture Hot Plugged Devices"
+    ID_EDIT_SEARCH          "Search captured data\nSearch"
+    ID_CAPTURE_START        "Start capturing USB traffic\nStart Capture"
+    ID_CAPTURE_STOP         "Stop capturing USB traffic\nStop Capture"
+    ID_EDIT_FILTER          "Filter unwanted data\nFilter"
+    ID_AUTOSCROLL           "Auto scroll capture log view\nAuto Scroll"
+END
+
+STRINGTABLE
+BEGIN
+    ID_SHOW_USBVIEW         "Show/Hide USB Device Tree\nUSB Device Tree"
+    ID_SHOW_INFO            "Show/Hide Info View\nInfo View"
+    ID_SHOW_BUFFER          "Show/Hide Buffer View\nBuffer View"
+END
+
+STRINGTABLE
+BEGIN
+    ID_HELP_HELP            "Display Help Manual\nHelp"
+    ID_FILE_REFRESH         "Refresh USB Device Tree\nRefresh"
+    ID_POPUP_COPYSHORTCUT   "Copy this shortcut to the clipboard"
+    ID_POPUP_ADDTOFAVOURITES "Add this shortcut to Favorites."
+    ID_POPUP_PROPERTIES     "Show the properties of this item"
+    ID_POPUP_ADDTOFAVORITES "Add this shortcut to your Favorites"
+    ID_POPUP_ADDTODESKTOP   "Add this shortcut to the Desktop"
+    ID_POPUP_OPEN           "Opens this shortcut"
+    ID_CAPTURE_ENTIRE_DEVICESTACK 
+                            "Capture entire device stack\nEntire Device Stack"
+    ID_RESIZE_COLUMNS       "Resize columns to fit\nResize columns to fit"
+    ID_POPUP_RESIZECOLUMNSTOFIT "Resize columns to fit\nResize columns to fit"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_HLINK_PROPERTIES    "Properties"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CLEAR_ALL_SELECTION  "Clear all selected devices\nClear all selected devices"
+    ID_TOOLTIPS             "Show request details as tooltip\nTooltips"
+    ID_FILE_EXPORT          "Export the captured data as html/xml/text\nExport Utility"
+    ID_CAPTURE_BACKGROUND   "Capture in background\nCapture in background"
+    ID_CAPTURE_NONSTOP      "Capture Continuously\nCapture Continuously"
+    ID_EDIT_TRIGGER         "Set Trigger\nTrigger"
+    ID_EXPORT_DEVINFO       "Export device information\nExport device information"
+END
+
+STRINGTABLE
+BEGIN
+    ID_HELP_SENDLOG         "Send Error Report to SysNucleus\nSend Error Report"
+    ID_EXPORT_BUFFER        "Export data buffer\nExport data buffer"
+    ID_PERF_STATISTICS      "View Performance Statistics\nPerformance Stats"
+    32875                   "Set Capture Buffer Size"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\USBTrace.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#if !defined(_AFXDLL)
+#include "afxribbon.rc"              // MFC ribbon and control bar resources
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

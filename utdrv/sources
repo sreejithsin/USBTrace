@@ -1,0 +1,16 @@
+TARGETNAME=utdrv
+TARGETTYPE=DRIVER
+TARGETPATH=obj
+
+MSC_WARNING_LEVEL=/W3
+
+SOURCES = init.c \
+		ioctl.c \
+		util.c \
+		read.c \
+		queue.c \
+		debug.c \
+		log.c \
+		utdrv.rc 
+
+AMD64_SOURCES = amd64\AsmRoutines.asm

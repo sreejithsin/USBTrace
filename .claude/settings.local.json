@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"^[^\\\\.]+\\\\.\\(cpp|h\\)$\")",
+      "Bash(\\\\.h)",
+      "Bash(vcproj\" | head -20)",
+      "Bash(grep -E \"\\\\.c$|\\\\.h$|\\\\.vcxproj|makefile\")"
+    ]
+  }
+}

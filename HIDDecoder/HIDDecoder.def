@@ -1,0 +1,7 @@
+; HIDDecoder.def : Declares the module parameters for the DLL.
+
+LIBRARY      "HIDDecoder"
+DESCRIPTION  'HIDDecoder Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here

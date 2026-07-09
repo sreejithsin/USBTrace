@@ -1,0 +1,7 @@
+; SICDecoder.def : Declares the module parameters for the DLL.
+
+LIBRARY      "SICDecoder"
+DESCRIPTION  'SICDecoder Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
