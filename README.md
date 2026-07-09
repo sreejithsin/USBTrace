@@ -1,10 +1,10 @@
 # USBTrace
 
-A Windows USB protocol analyzer that captures and decodes USB traffic at the kernel level. USBTrace consists of a kernel-mode filter driver, a GUI application for real-time capture and analysis, and a set of decoder plug-ins for major USB device classes.
+A Windows USB protocol analyzer that captures and decodes USB traffic at the kernel level. USBTrace consists of a kernel-mode capture driver, a GUI application for real-time capture and analysis, and a set of decoder plug-ins for major USB device classes.
 
 ## Features
 
-- Real-time USB packet capture via kernel-mode filter driver
+- Real-time USB packet capture via IAT (Import Address Table) patching of USB driver images
 - Per-device and per-class filtering
 - Trigger-based capture (start/stop on matching patterns)
 - Non-stop (circular buffer) capture mode
@@ -43,7 +43,7 @@ A Windows USB protocol analyzer that captures and decodes USB traffic at the ker
 └────────────┬─────────────────┘
              │  IOCTL
 ┌────────────▼─────────────────┐
-│    utdrv.sys (kernel driver) │  WDM filter driver — hooks USB stack
+│    utdrv.sys (kernel driver) │  Privileged IAT-write helper (not a filter driver)
 └──────────────────────────────┘
              │  per-packet data
 ┌────────────▼─────────────────┐
@@ -51,7 +51,13 @@ A Windows USB protocol analyzer that captures and decodes USB traffic at the ker
 └──────────────────────────────┘
 ```
 
-The GUI reads raw USB packets captured by `utdrv.sys` and passes them to the appropriate decoder DLL based on the USB class of the device. Decoded results are displayed in a list view with expandable detail panes.
+`utdrv.sys` is **not** a WDM filter driver attached to the USB device stack — `DriverEntry` (`utdrv/Init.c`) creates a plain control device (`\Device\utdrv`) for IOCTL communication and never calls `IoAttachDeviceToDeviceStack`/`AddDevice`. Instead, capture works by patching the Import Address Table (IAT) of the relevant driver images directly in kernel memory:
+
+1. The GUI (`CDriverMon` in `USBTrace/DriverMon.cpp`) memory-maps the on-disk driver image (`SEC_IMAGE`) of the target driver (e.g. a USB device's function driver, or the hub driver `usbhub.sys` / `Wdf01000.sys` for enumeration events), walks its PE headers (`IMAGE_DOS_HEADER` → `IMAGE_NT_HEADERS` → import directory) to locate the IAT slots for key WDM entry points (`IofCallDriver`, `IofCompleteRequest`, `PoCallDriver`, `IoCreateDevice`), and combines that with the driver's runtime load base to compute the live IAT addresses.
+2. Those addresses are sent to `utdrv.sys` via `IOCTL_UTDRV_START_MONITOR` / `IOCTL_UTDRV_START_MONITOR_FOR_DEVARRIVAL` (`utdrv/ioctl.c`), which overwrites the IAT entries with proxy trampolines (saving the originals for restore on stop). The trampolines log each IRP and then jump to the original routine, so target drivers keep functioning unmodified.
+3. Hooking `IoCreateDevice` on the hub driver specifically catches new child PDO creation the instant a device is plugged in, letting utdrv immediately begin patching that new device's own driver — which is how enumeration traffic is captured despite there being no filter device object attached ahead of time.
+
+The GUI reads raw USB packets captured this way and passes them to the appropriate decoder DLL based on the USB class of the device. Decoded results are displayed in a list view with expandable detail panes.
 
 ## Requirements
 
@@ -91,7 +97,7 @@ Or open a WDK build command prompt and run `build` in the `utdrv` directory for 
 
 ```
 USBTrace/          Main GUI application (MFC)
-utdrv/             Kernel-mode filter driver (WDM/WDK)
+utdrv/             Kernel-mode IAT-patch helper driver (WDM/WDK)
 HIDDecoder/        HID class decoder DLL
 HubDecoder/        Hub class decoder DLL
 MSDDecoder/        Mass Storage decoder DLL
